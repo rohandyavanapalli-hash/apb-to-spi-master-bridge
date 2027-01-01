@@ -1,4 +1,4 @@
-# AMBA APB3-to-SPI Master Bridge Controller (SystemVerilog / Verilog HDL)
+# AMBA APB-to-SPI Master Bridge Controller (SystemVerilog / Verilog HDL)
 
 ## Overview
 
