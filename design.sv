@@ -74,7 +74,7 @@ module spi_master_core (
                             sclk_reg <= ~sclk_reg;
 
                             if (half_bit_cnt[0] == 1'b0) begin
-                                // LEADING EDGE
+                                
                                 if (!cpha) begin
                                     rx_shift <= {rx_shift[6:0], miso};
                                 end else begin
@@ -117,7 +117,7 @@ endmodule
 
 
 module apb_spi_bridge (
-    // APB Slave Interface
+    
     input  logic        PCLK,
     input  logic        PRESETn,
     input  logic        PSEL,
